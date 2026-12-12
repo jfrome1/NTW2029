@@ -16,7 +16,7 @@ This repository contains only the course website. Course design work, class meet
 `C:\Dev\repos\AI-projects\ntw2029 course design\`
 
 Transcripts are organized by semester in:
-`C:\Dev\repos\AI-projects\ntw2029 course design\tasks\transcript-analysis\transcripts organized\`
+`C:\Dev\repos\AI-projects\ntw2029 course design\data\transcripts\`
 
 ## Course Pages Are Generated From the Planner Map And Should Not Be Edited
 
@@ -56,7 +56,7 @@ Before responding, check if the prompt involves these topics. If so, load the co
 | link syntax, markdown links, heading ID                                 | `{AI_PROJECTS}/ntw2029 course design/references/link-syntax-quick-reference.md`                |
 | astro.config.mjs, build config, astro-compress, sidebar missing, page not appearing, broken or missing image, dev server not showing a change, restarting pnpm dev, draft frontmatter, content entry error, responsive CSS not applying, Vercel deployment or build logs, ignored build step, rehype plugins, site URL, log in to the site, inspect the live site, view as a student | `{AI_PROJECTS}/ntw2029 course design/context/project-website-context.md`                       |
 | local build fails, node_modules, pnpm, corepack, packageManager pin, parseCookie error, Starlight schema error on build | `{AI_PROJECTS}/pc-management/references/per-machine-dependencies.md`                            |
-| writing style, student email, post-class feedback, course document tone | `{AI_PROJECTS}/ntw2029 course design/standards/JF_Frome_writing_style.md`                      |
+| writing style, student email, post-class feedback, course document tone | `{AI_PROJECTS}/AI-system/references/ai-instructions/JF_Frome_writing_style.md`                      |
 | assignment structure, assignment template, creating assignment          | `{AI_PROJECTS}/ntw2029 course design/standards/assignment-template.md`                         |
 | page criteria, page evaluation, requirements page, resource page        | `{AI_PROJECTS}/ntw2029 course design/standards/course-page-criteria.md`                        |
 | EP paper examples, assignment topic examples, P2 examples, lecture examples | `{AI_PROJECTS}/ntw2029 course design/references/p2-example-topics-2420.md`                 |
