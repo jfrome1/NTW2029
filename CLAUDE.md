@@ -24,6 +24,8 @@ Since 2026-08-12, the Freeplane planner map `C:\Dev\repos\AI-projects\ntw2029 co
 
 Make all changes to website content in the planner map, not the markdown pages in `C:\Dev\repos\NTW2029\src\content\docs\course-ntw2029`. All changes made to .md files in that folder will be overwritten by the groovy script, except for the YAML frontmatter.
 
+Before changing website content in the map, read `C:\Dev\repos\AI-projects\freeplane\references\freeplane-native-ai-guide.md`, which says how to work in the open map and what to do when the Freeplane tools are missing, and `C:\Dev\repos\AI-projects\ntw2029 course design\references\planner-map-structure.md`, which says how the map is put together. To add, move, or rename a page, follow `C:\Dev\repos\AI-projects\ntw2029 course design\workflows\add-or-move-website-page.md`.
+
 Every markdown page in `C:\Dev\repos\NTW2029\src\content\docs\course-ntw2029` should have a corresponding node in the map. Treat a page without such a node as a defect to resolve with the user.
 
 The rule covers page bodies only. Astro configuration, components, styles, and everything outside `C:\Dev\repos\NTW2029\src\content\docs\course-ntw2029` are authored in this repo as normal.
