@@ -42,9 +42,7 @@ Your working thesis from the last assignment identified what drives the disagree
 	- e.g. do the two sides answer different research questions, or different parts of one question?
 - combining the two theories, if the two sides use a key term in different senses and their theories can be combined once the senses are separated
 - checking a study the commentary cites, to see whether it says what the commentary claims
-
-<!-- - evaluating the positions, once you've explained why the two disagree -->
-
+  <!-- - evaluating the positions, once you've explained why the two disagree -->
 - working with a concession, if the target's response grants the commentary's point: what was conceded, why the gap exists, and what addressing it would take
 
 Your draft thesis doesn't have to have Parts A, B, and C in the style of the working thesis. It may omit parts unimportant to your argument or add new types of observations that came out of your analysis, and parts you leave out of the thesis can still appear in the body as steps in your analysis.

@@ -27,9 +27,7 @@ The items below help us make the most of our conference time. Following them mea
 **Book your conference:**
 
 - Book your conference using the links above
-
-<!-- ##### :x instructions -->
-
+  <!-- ##### :x instructions -->
 - Check times carefully: schedule when you can review feedback during the 2 hours before we meet [:why this timing matters](#x-why-this-timing-matters)
 
 <!-- - [:What if I see strange conference times?](#x-what-if-i-see-strange-conference-times) - this was for troubleshooting time zone issues with Microsoft Booking, not Zoom -->

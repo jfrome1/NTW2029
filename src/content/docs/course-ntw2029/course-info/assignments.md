@@ -200,7 +200,7 @@ Comments are like personal notes; they're for you, not your reader. It's profess
 
 ##### :x how-to-remove-comments
 
-To remove comments in Google Docs, click the checkmark on each comment to mark it resolved, which removes it from your document. You have to do this one comment at a time; Google Docs has no way to remove all comments at once. (If you know of a way, tell me!)
+To remove comments in Google Docs, click the checkmark on each comment to mark it resolved, which removes it from your document. You have to do this one comment at a time. (Technically, you can remove them all at once by making a new copy of the document without comments, but that disconnects the document from your writing history, which isn't allowed.)
 
 ![Marking a comment resolved in Google Docs](/images/gdocs-comment-mark-resolved.png)
 

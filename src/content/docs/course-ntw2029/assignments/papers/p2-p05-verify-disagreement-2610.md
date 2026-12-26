@@ -41,8 +41,7 @@ Answer the exact question that is asked. These questions may seem to overlap, bu
 3. How does the commentary describe the target's position on the point being criticized? [:guidance](#x-question-3-guidance)
 
 4. Explain the criticism that you plan to focus on. [:guidance](#x-question-4-guidance)
-
-<!-- [:examples](#x-examples-for-question-4) -->
+   <!-- [:examples](#x-examples-for-question-4) -->
 
 5. What reasoning or evidence supports the commentary's criticism? [:guidance](#x-question-5-guidance)
 

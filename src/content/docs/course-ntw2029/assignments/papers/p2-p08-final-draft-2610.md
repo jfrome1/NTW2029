@@ -18,14 +18,10 @@ Your final paper has the same parts as your P07 draft, except no simplified outl
 
 - **Introduction** that orients readers to the academic conversation, briefly explains what the target argues and what the commentary criticizes, presents your thesis explaining why they reach different conclusions, and previews the significance of your thesis.
 - **Body** explaining both positions and analyzing why they reach different conclusions. Support your thesis with specific textual evidence and reasoning.
-
-<!-- **Conclusion** discussing what understanding why they reach different conclusions contributes to the academic conversation -->
-
+  <!-- **Conclusion** discussing what understanding why they reach different conclusions contributes to the academic conversation -->
 - **Conclusion** discussing the significance of your thesis, meaning what your analysis shows beyond the specific disagreement your paper focuses on. [:what significance means](/course-ntw2029/assignments/papers/p2-p07-full-draft-and-outline-2610/#x-implications-and-significance)
 - **Reference list** formatted according to the Citations page (see Resources section).
-
-<!-- **Use at least 4 academic sources:** target article, commentary, author's response (if applicable), and at least 1 additional source -->
-
+  <!-- **Use at least 4 academic sources:** target article, commentary, author's response (if applicable), and at least 1 additional source -->
 - **Use and cite at least 4 academic sources in the text of your essay**. The target article, commentary, and author's response each count as one source; make sure all items in your reference list are cited in your text, and vice-versa. [:Using additional sources appropriately](/course-ntw2029/assignments/papers/p2-p07-full-draft-and-outline-2610/#x-using-additional-sources-appropriately)
 
 <!-- These are the same core requirements as P07, revised and polished based on feedback. See [P07](/course-ntw2029/assignments/papers/p2-p07-full-draft-and-outline-2610/) for detailed guidance on introduction structure, explanation and analysis integration, and significance discussion development. -->
